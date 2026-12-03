@@ -1,1 +1,1 @@
-# how-open-data-changes-the-way-we-evaluate-information
+# How Open Data Changes the Way We Evaluate Information
